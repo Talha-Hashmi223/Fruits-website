@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshHarvest - Premium Organic Fruits</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-apple-alt"></i> FreshHarvest
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#fruits">Fruits</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn-login" href="#login">Login</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section with Hero -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6 hero-content">
+                    <h1 class="hero-title">Nature's Sweetest Treasures</h1>
+                    <p class="hero-subtitle">Handpicked organic fruits delivered fresh to your doorstep. Experience the pure taste of nature.</p>
+                    <div class="hero-buttons">
+                        <a href="#fruits" class="btn btn-primary-custom">Explore Fruits</a>
+                        <a href="#about" class="btn btn-outline-custom">Learn More</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=800&h=800&fit=crop" alt="Fresh Fruits" class="hero-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="about-image-grid">
+                        <img src="https://images.unsplash.com/photo-1464454709131-ffd692591ee5?w=400&h=500&fit=crop" alt="Farm" class="about-img-1">
+                        <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?w=400&h=500&fit=crop" alt="Fresh Pick" class="about-img-2">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="section-title">Grown with Love, Delivered with Care</h2>
+                    <p class="section-text">At FreshHarvest, we believe in the power of nature. Our fruits are grown in sustainable farms, nurtured by passionate farmers who care deeply about quality and the environment.</p>
+                    <p class="section-text">Every piece of fruit is carefully selected, ensuring you receive only the finest produce. From farm to table, we maintain the highest standards of freshness and flavor.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3>500+</h3>
+                            <p>Happy Customers</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>50+</h3>
+                            <p>Fruit Varieties</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>100%</h3>
+                            <p>Organic</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fruits Section -->
+    <section id="fruits" class="fruits-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Our Fresh Collection</h2>
+                <p class="section-subtitle">Discover our premium selection of organic fruits</p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Fruit Card 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="fruit-card" data-hover-img="https://images.unsplash.com/photo-1587049352846-4a222e784163?w=600&h=800&fit=crop">
+                        <div class="fruit-card-inner">
+                            <img src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=600&h=800&fit=crop" alt="Strawberries" class="fruit-img">
+                            <div class="fruit-overlay">
+                                <div class="fruit-info">
+                                    <h3 class="fruit-name">Fresh Strawberries</h3>
+                                    <p class="fruit-desc">Sweet and juicy organic strawberries</p>
+                                    <p class="fruit-price">$4.99/lb</p>
+                                    <button class="btn-add-cart">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fruit Card 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="fruit-card" data-hover-img="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?w=600&h=800&fit=crop">
+                        <div class="fruit-card-inner">
+                            <img src="https://images.unsplash.com/photo-1587132137056-bfbf0166836e?w=600&h=800&fit=crop" alt="Blueberries" class="fruit-img">
+                            <div class="fruit-overlay">
+                                <div class="fruit-info">
+                                    <h3 class="fruit-name">Organic Blueberries</h3>
+                                    <p class="fruit-desc">Antioxidant-rich superfood berries</p>
+                                    <p class="fruit-price">$6.99/lb</p>
+                                    <button class="btn-add-cart">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fruit Card 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="fruit-card" data-hover-img="https://images.unsplash.com/photo-1587411768695-615f7b4e9e2b?w=600&h=800&fit=crop">
+                        <div class="fruit-card-inner">
+                            <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=600&h=800&fit=crop" alt="Mangoes" class="fruit-img">
+                            <div class="fruit-overlay">
+                                <div class="fruit-info">
+                                    <h3 class="fruit-name">Tropical Mangoes</h3>
+                                    <p class="fruit-desc">Perfectly ripe and naturally sweet</p>
+                                    <p class="fruit-price">$3.49/each</p>
+                                    <button class="btn-add-cart">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fruit Card 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="fruit-card" data-hover-img="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?w=600&h=800&fit=crop">
+                        <div class="fruit-card-inner">
+                            <img src="https://images.unsplash.com/photo-1557800636-894a64c1696f?w=600&h=800&fit=crop" alt="Oranges" class="fruit-img">
+                            <div class="fruit-overlay">
+                                <div class="fruit-info">
+                                    <h3 class="fruit-name">Valencia Oranges</h3>
+                                    <p class="fruit-desc">Bursting with vitamin C goodness</p>
+                                    <p class="fruit-price">$5.49/lb</p>
+                                    <button class="btn-add-cart">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fruit Card 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="fruit-card" data-hover-img="https://pngimg.com/d/strawberry_PNG2595.png">
+                        <div class="fruit-card-inner">
+                            <img src="https://pngimg.com/d/strawberry_PNG2595.png" alt="Avocados" class="fruit-img">
+                            <div class="fruit-overlay">
+                                <div class="fruit-info">
+                                    <h3 class="fruit-name">Hass Avocados</h3>
+                                    <p class="fruit-desc">Creamy and nutrient-dense</p>
+                                    <p class="fruit-price">$2.99/each</p>
+                                    <button class="btn-add-cart">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fruit Card 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="fruit-card" data-hover-img="https://images.unsplash.com/photo-1599579181820-a43c0c4e8c8f?w=600&h=800&fit=crop">
+                        <div class="fruit-card-inner">
+                            <img src="https://images.unsplash.com/photo-1601039641847-7857b994d704?w=600&h=800&fit=crop" alt="Kiwis" class="fruit-img">
+                            <div class="fruit-overlay">
+                                <div class="fruit-info">
+                                    <h3 class="fruit-name">Fresh Kiwis</h3>
+                                    <p class="fruit-desc">Tangy and refreshing green gems</p>
+                                    <p class="fruit-price">$4.49/lb</p>
+                                    <button class="btn-add-cart">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fruit Card 7 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="fruit-card" data-hover-img="https://images.unsplash.com/photo-1620706857370-e1b9770e8bb1?w=600&h=800&fit=crop">
+                        <div class="fruit-card-inner">
+                            <img src="https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?w=600&h=800&fit=crop" alt="Watermelon" class="fruit-img">
+                            <div class="fruit-overlay">
+                                <div class="fruit-info">
+                                    <h3 class="fruit-name">Sweet Watermelon</h3>
+                                    <p class="fruit-desc">Hydrating summer favorite</p>
+                                    <p class="fruit-price">$7.99/each</p>
+                                    <button class="btn-add-cart">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fruit Card 8 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="fruit-card" data-hover-img="https://pngimg.com/d/strawberry_PNG2595.png">
+                        <div class="fruit-card-inner">
+                            <img src="https://pngimg.com/d/apple_PNG12439.png" alt="Grapes" class="fruit-img">
+                            <div class="fruit-overlay">
+                                <div class="fruit-info">
+                                    <h3 class="fruit-name">Red Grapes</h3>
+                                    <p class="fruit-desc">Seedless and perfectly sweet</p>
+                                    <p class="fruit-price">$5.99/lb</p>
+                                    <button class="btn-add-cart">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fruit Card 9 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="fruit-card" data-hover-img="https://pngimg.com/d/apple_PNG12439.png">
+                        <div class="fruit-card-inner">
+                            <img src="https://pngimg.com/d/pineapple_PNG2751.png" alt="Pineapple" class="fruit-img">
+                            <div class="fruit-overlay">
+                                <div class="fruit-info">
+                                    <h3 class="fruit-name">Golden Pineapple</h3>
+                                    <p class="fruit-desc">Tropical sweetness in every bite</p>
+                                    <p class="fruit-price">$4.99/each</p>
+                                    <button class="btn-add-cart">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-text mb-4">Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+                    
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Visit Us</h4>
+                                <p>123 Orchard Lane, Farm Valley, CA 90210</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>hello@freshharvest.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <form class="contact-form">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Subject">
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary-custom w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Section -->
+    <section id="login" class="login-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-5 col-md-7">
+                    <div class="login-card">
+                        <div class="text-center mb-4">
+                            <i class="fas fa-user-circle login-icon"></i>
+                            <h2 class="login-title">Welcome Back</h2>
+                            <p class="login-subtitle">Sign in to your account</p>
+                        </div>
+                        
+                        <form class="login-form">
+                            <div class="mb-3">
+                                <label class="form-label">Email Address</label>
+                                <input type="email" class="form-control" placeholder="Enter your email" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Password</label>
+                                <input type="password" class="form-control" placeholder="Enter your password" required>
+                            </div>
+                            <div class="mb-3 form-check">
+                                <input type="checkbox" class="form-check-input" id="rememberMe">
+                                <label class="form-check-label" for="rememberMe">Remember me</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary-custom w-100 mb-3">Sign In</button>
+                            <div class="text-center">
+                                <a href="#" class="forgot-link">Forgot Password?</a>
+                            </div>
+                        </form>
+                        
+                        <div class="divider">
+                            <span>OR</span>
+                        </div>
+                        
+                        <div class="social-login">
+                            <button class="btn-social btn-google">
+                                <i class="fab fa-google"></i> Sign in with Google
+                            </button>
+                            <button class="btn-social btn-facebook">
+                                <i class="fab fa-facebook-f"></i> Sign in with Facebook
+                            </button>
+                        </div>
+                        
+                        <div class="text-center mt-4">
+                            <p>Don't have an account? <a href="#" class="signup-link">Sign Up</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+                    <h3 class="footer-brand">
+                        <i class="fas fa-apple-alt"></i> FreshHarvest
+                    </h3>
+                    <p class="footer-text">Your trusted source for premium organic fruits. Fresh from farm to your table.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#fruits">Fruits</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <h4 class="footer-title">Customer Care</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-text">Subscribe for fresh deals and updates!</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 FreshHarvest. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script src="./script.js">
+        // Smooth Scrolling for Navigation Links
+          </script>
+</body>
+</html>
